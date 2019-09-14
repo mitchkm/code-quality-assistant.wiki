@@ -1,5 +1,7 @@
 Currently, code analysis is done through the python-based code analyzer [Lizard](https://github.com/terryyin/lizard).
 
+This page was last updated with info in accordance with [Lizard](https://github.com/terryyin/lizard) ver 1.16.6 on 9/21/2019.
+
 ## List of supported languages:
 
 -  C/C++ (works with C++14)
