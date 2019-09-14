@@ -17,7 +17,18 @@ Currently, code analysis is done through the python-based code analyzer [Lizard]
 -  Golang
 -  Lua
 
-## List of metrics collected
+## List of metrics
+Below are all the measures collected by our code analyzer on each function in a codebase.
+### tokens
+### params
+### length
+### nloc - number of lines of code
+### ccn - cyclomatic complexity
+### fanIn - structural fan-in of procedures (local)
+### fanOut - structural fan-out of procedures (local)
+### generalFanOut - structural fan-out of procedures (global)
+### maxNestingDepth - maximum nesting depth of a function
+### maxNestedStructures - maximum nested structures within a function
 
 ## Code duplicate detection through [Lizard](https://github.com/terryyin/lizard)
 
