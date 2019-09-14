@@ -20,7 +20,9 @@ Currently, code analysis is done through the python-based code analyzer [Lizard]
 ## List of metrics
 Below are all the measures collected by our code analyzer on each function in a codebase.
 ### tokens
-Tokens are used to parse a function to generate all other metrics. They are the tokenized form of source code. See this example: `if (abc % 3 != 0)` would be tokenized to these `[‘if’, ‘(‘, ‘abc’, ‘%’, ‘3’, ‘!=‘, ‘0’, ‘)’]` 8 tokens.
+Tokens are used to parse a function to generate all other metrics. They are the tokenized form of source code. 
+
+See this example: `if (abc % 3 != 0)` would be tokenized to these `[‘if’, ‘(‘, ‘abc’, ‘%’, ‘3’, ‘!=‘, ‘0’, ‘)’]` 8 tokens.
 ### params
 The number of parameters a function takes in.
 ### length
