@@ -44,6 +44,8 @@ This describes the maximum depth of a nested statement. In a properly indented c
 ### maxNestedStructures - maximum nested structures within a function
 
 ## Code duplicate detection through [Lizard](https://github.com/terryyin/lizard)
+Duplicate code is detected by searching through sequences of tokens and finding long sequences that match between files. The groups of files (and the start & end lines) with duplicate segments are then reported.
+
 
 ## Limitations (taken directly from [Lizard](https://github.com/terryyin/lizard) README)
 Lizard requires syntactically correct code.
