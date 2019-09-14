@@ -19,7 +19,7 @@ Currently, code analysis is done through the python-based code analyzer [Lizard]
 
 ## List of metrics collected
 
-## Code duplicate detection through [Lizard](https://github.com/terryyin/lizard) README)
+## Code duplicate detection through [Lizard](https://github.com/terryyin/lizard)
 
 ## Limitations (taken directly from [Lizard](https://github.com/terryyin/lizard) README)
 Lizard requires syntactically correct code.
