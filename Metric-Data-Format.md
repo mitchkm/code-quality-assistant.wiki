@@ -156,5 +156,7 @@ The format data should take looks like this:
       ]
     }
   ]
-};```
+};
+```
+
 See the full json [here](https://github.com/mitchkm/apple-surp-2019/blob/master/web-ui/src/Data/example.ts)
