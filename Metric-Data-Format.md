@@ -1,7 +1,8 @@
 Metric data is formatted in json a specific way to be processed by the javascript code in our web UI.
 
 The format data should take looks like this: 
-```{
+```
+{
   path: "/mnt/g/Projects/apple-surp-2019/code-analysis/examples-to-analyze/",
   duplicateInfo: {
     duplicates: [
@@ -59,81 +60,7 @@ The format data should take looks like this:
           maxNestingDepth: 3,
           maxNestedStructures: 3
         },
-        {
-          name: "resource_path",
-          longName: "resource_path( relative_path )",
-          startLine: 40,
-          nloc: 6,
-          ccn: 2,
-          tokens: 37,
-          params: 1,
-          length: 9,
-          fanIn: 1,
-          fanOut: 0,
-          generalFanOut: 6,
-          maxNestingDepth: 1,
-          maxNestedStructures: 5
-        },
-        {
-          name: "createWebFiles",
-          longName: "createWebFiles( )",
-          startLine: 51,
-          nloc: 2,
-          ccn: 1,
-          tokens: 13,
-          params: 0,
-          length: 2,
-          fanIn: 1,
-          fanOut: 1,
-          generalFanOut: 6,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "injectData",
-          longName: "injectData( json )",
-          startLine: 55,
-          nloc: 8,
-          ccn: 2,
-          tokens: 61,
-          params: 1,
-          length: 9,
-          fanIn: 1,
-          fanOut: 0,
-          generalFanOut: 15,
-          maxNestingDepth: 1,
-          maxNestedStructures: 8
-        },
-        {
-          name: "buildFilenameList",
-          longName: "buildFilenameList( path )",
-          startLine: 66,
-          nloc: 10,
-          ccn: 5,
-          tokens: 76,
-          params: 1,
-          length: 10,
-          fanIn: 1,
-          fanOut: 1,
-          generalFanOut: 15,
-          maxNestingDepth: 4,
-          maxNestedStructures: 12
-        },
-        {
-          name: "getExtensionFromFilename",
-          longName: "getExtensionFromFilename( path )",
-          startLine: 78,
-          nloc: 4,
-          ccn: 1,
-          tokens: 24,
-          params: 1,
-          length: 4,
-          fanIn: 1,
-          fanOut: 0,
-          generalFanOut: 3,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        }
+        ...
       ]
     },
     {
@@ -171,97 +98,7 @@ The format data should take looks like this:
           maxNestingDepth: 0,
           maxNestedStructures: 0
         },
-        {
-          name: "adjustInsetForKeyboard",
-          longName:
-            "adjustInsetForKeyboard isShow : Bool , notification : Notification",
-          startLine: 54,
-          nloc: 9,
-          ccn: 2,
-          tokens: 69,
-          params: 2,
-          length: 9,
-          fanIn: 2,
-          fanOut: 0,
-          generalFanOut: 2,
-          maxNestingDepth: 1,
-          maxNestedStructures: 13
-        },
-        {
-          name: "dismissKeyboard",
-          longName: "dismissKeyboard",
-          startLine: 64,
-          nloc: 3,
-          ccn: 1,
-          tokens: 11,
-          params: 0,
-          length: 3,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "keyboardWillShow",
-          longName: "keyboardWillShow notification : Notification",
-          startLine: 68,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 1,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "keyboardWillHide",
-          longName: "keyboardWillHide notification : Notification",
-          startLine: 72,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 1,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "openZoomingController",
-          longName: "openZoomingController sender : AnyObject",
-          startLine: 76,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "prepare",
-          longName: "prepare for segue : UIStoryboardSegue , sender : Any?",
-          startLine: 80,
-          nloc: 8,
-          ccn: 4,
-          tokens: 42,
-          params: 2,
-          length: 8,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 0,
-          maxNestingDepth: 3,
-          maxNestedStructures: 15
-        }
+        ...
       ]
     },
     {
@@ -315,81 +152,7 @@ The format data should take looks like this:
           maxNestingDepth: 1,
           maxNestedStructures: 1
         },
-        {
-          name: "dismissKeyboard",
-          longName: "dismissKeyboard",
-          startLine: 64,
-          nloc: 3,
-          ccn: 1,
-          tokens: 11,
-          params: 0,
-          length: 3,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "keyboardWillShow",
-          longName: "keyboardWillShow notification : Notification",
-          startLine: 68,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 1,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "keyboardWillHide",
-          longName: "keyboardWillHide notification : Notification",
-          startLine: 72,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 1,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "openZoomingController",
-          longName: "openZoomingController sender : AnyObject",
-          startLine: 76,
-          nloc: 3,
-          ccn: 1,
-          tokens: 18,
-          params: 1,
-          length: 3,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 1,
-          maxNestingDepth: 0,
-          maxNestedStructures: 0
-        },
-        {
-          name: "prepare",
-          longName: "prepare for segue : UIStoryboardSegue , sender : Any?",
-          startLine: 80,
-          nloc: 8,
-          ccn: 4,
-          tokens: 42,
-          params: 2,
-          length: 8,
-          fanIn: 0,
-          fanOut: 0,
-          generalFanOut: 0,
-          maxNestingDepth: 3,
-          maxNestedStructures: 3
-        }
+       ...
       ]
     }
   ]
