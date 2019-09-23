@@ -1,7 +1,7 @@
 Metric data is formatted in json a specific way to be processed by the javascript code in our web UI.
 
 The format data should take looks like this: 
-`{
+```{
   path: "/mnt/g/Projects/apple-surp-2019/code-analysis/examples-to-analyze/",
   duplicateInfo: {
     duplicates: [
@@ -393,4 +393,4 @@ The format data should take looks like this:
       ]
     }
   ]
-};`
+};```
