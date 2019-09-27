@@ -9,7 +9,7 @@
   ![](https://github.com/mitchkm/code-quality-assistant/blob/master/images/colors.png)
   - WhiteList/BlackList: whitelist/blacklist files to show/filter from the tree map.\n
   ![](https://github.com/mitchkm/code-quality-assistant/blob/master/images/filter.png)
-  - URL Parameter Injection: Chart configurations can be injected within the URL and shared with other developers.
+  - URL Parameter Injection: Chart configurations can be injected within the URL and shared with other developers.\n
   ![](https://github.com/mitchkm/code-quality-assistant/blob/master/images/url_injection.png)
 ### Duplicate Code Detection
 ![](https://github.com/mitchkm/code-quality-assistant/blob/master/images/duplicate_code.png)
